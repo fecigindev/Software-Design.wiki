@@ -5,3 +5,4 @@ Desain perangkat lunak adalah proses meciptakan alat untuk mempermudah pekerjaan
 1. Pembagian kerja<br>
 program harus dibuat secara bertahap, untuk mempermudah pekerjaan anda bisa membagiakannya ke dalam beberapa bagian dan meminta orang lain mengerjakan bagian yang berbeda
 2. Analisis Modular <br>
+setiap kali bagian program yang selesai dan harus dianalisis lagi untuk memastikan semua komponen bekerja
