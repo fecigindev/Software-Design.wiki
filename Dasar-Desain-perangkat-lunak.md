@@ -2,5 +2,5 @@ Desain perangkat lunak adalah proses meciptakan alat untuk mempermudah pekerjaan
 
 ### komponene yang harus ada dalam suatu program
 
-1. Pembagian kerja
+1. Pembagian kerja<br>
 program harus dibuat secara bertahap, untuk mempermudah pekerjaan anda bisa membagiakannya ke dalam beberapa bagian dan meminta orang lain mengerjakan bagian yang berbeda
