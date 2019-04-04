@@ -1,0 +1,1 @@
+tentang konsep dasar
